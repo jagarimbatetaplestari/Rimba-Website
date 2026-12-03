@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { APPLE_APP_STORE_URL } from '@/lib/constants';
+import { APPLE_APP_STORE_URL, INSTAGRAM_URL } from '@/lib/constants';
 import { SUPPORT_EMAIL } from '@/lib/legal/legalContent';
 
 interface FooterSectionProps {
@@ -143,6 +143,7 @@ export function FooterSection({ onDownloadClick }: FooterSectionProps) {
             <a href="/terms" className="hover:text-[#F3ECE2] transition-colors">Terms</a>
             <a href="/delete-account" className="hover:text-rose-400 text-rose-400/90 transition-colors">Hapus Akun</a>
             <a href={`mailto:${SUPPORT_EMAIL}?subject=Rimba%20Support`} className="hover:text-[#F3ECE2] transition-colors">Support</a>
+            <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="hover:text-[#F3ECE2] transition-colors">Instagram</a>
             <a href="#faq" className="hover:text-[#F3ECE2] transition-colors">FAQ</a>
             <a
               href={APPLE_APP_STORE_URL}
