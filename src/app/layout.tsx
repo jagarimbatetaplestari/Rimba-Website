@@ -18,19 +18,35 @@ const sourceSerif = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
-  title: 'Rimba — 3D Mindful Focus Sanctuary',
-  description: 'Cultivate peace of mind and grow a living 3D diorama island through mindful focus sessions.',
+  title: 'Rimba — Focus Timer & 3D Sanctuary Forest',
+  description: 'Cultivate deep focus and grow a living 3D diorama island through Pomodoro sessions, Liquid Glass iOS widgets, and calming nature soundscapes.',
   metadataBase: new URL('https://rimba-website.jagarimba-tetaplestari.workers.dev/'),
   icons: {
     icon: '/logo-web.png',
     apple: '/logo-web.png',
+  },
+  openGraph: {
+    title: 'Rimba — Focus Timer & 3D Sanctuary Forest',
+    description: 'Grow a living 3D island every time you focus. Track Pomodoro sessions with iOS widgets and calming nature soundscapes.',
+    url: 'https://rimba-website.jagarimba-tetaplestari.workers.dev/',
+    siteName: 'Rimba',
+    images: [{ url: '/logo-web.png' }],
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Rimba — Focus Timer & 3D Sanctuary Forest',
+    description: 'Grow a living 3D island every time you focus.',
+    images: ['/logo-web.png'],
+  },
+  other: {
+    'apple-itunes-app': 'app-id=6825621183',
   },
 };
 
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  maximumScale: 1,
 };
 
 export default function RootLayout({

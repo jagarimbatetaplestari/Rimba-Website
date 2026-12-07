@@ -89,7 +89,7 @@ export function FooterSection({ onDownloadClick }: FooterSectionProps) {
               An unhurried 3D sanctuary for mindful concentration. No countdown anxiety, no punitive gamification—just sovereign focus that blooms from fertile soil.
             </p>
             <div className="pt-2 text-[11px] text-[#8C7A6B]">
-              Version 0.1.0 · Single Route Sanctuary
+              Rimba Focus Sanctuary · iOS App & Web
             </div>
           </div>
 
@@ -113,7 +113,7 @@ export function FooterSection({ onDownloadClick }: FooterSectionProps) {
             </div>
             <ul className="space-y-2.5 text-[#C7B7A8]">
               <li><a href="#faq" className="hover:text-[#34D399] transition-colors">Sanctuary FAQ</a></li>
-              <li><span className="text-[#8C7A6B]">Zero Tree Death Penalty</span></li>
+              <li><span className="text-[#8C7A6B]">Mindful Focus & Gentle Streaks</span></li>
               <li><span className="text-[#8C7A6B]">Real-Time Circadian Sky</span></li>
               <li><span className="text-[#8C7A6B]">100% Local Device Sovereignty</span></li>
             </ul>
